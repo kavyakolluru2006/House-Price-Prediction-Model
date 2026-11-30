@@ -28,7 +28,7 @@ It contains various house-related features such as:
 - Bedroom Count
 - Other numerical housing features
 
-**Target Variable:** `SalePrice`
+**Target Variable:** `price`
 
 ## Algorithm
 ### Linear Regression
